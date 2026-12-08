@@ -8,7 +8,7 @@ Always active and up-to-date SSL pinning bypass service.
 
 You need another app ssl pinning bypass ios, android anything contact me.  
 
-contact telegram: [@derdomerdo](https://t.me/derdomerdo)
+contact telegram: [@derdomerdo](https://t.me/derdomerd)
 
 
 ## Installation
